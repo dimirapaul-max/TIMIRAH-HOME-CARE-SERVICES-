@@ -1,2 +1,2 @@
-# TIMIRAH-HOME-CARE-SERVICES-
-Timirah Home Care Services provides the passionate care of your loved ones right from your home. 
+# TIMIRAH-HOME-CARE
+Professional and Compassionate elderly care, post hospital and surgical care, maternal and child care, medication management, and mental health care 
